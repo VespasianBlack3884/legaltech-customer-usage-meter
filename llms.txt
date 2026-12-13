@@ -1,0 +1,19 @@
+# legaltech-customer-usage-meter
+
+> A focused Python service that meters legal-tech matter work by customer and checks account usage timeseries.
+
+## What this repository proves
+
+User outcome: A runnable customer meter with an envelope-aware account usage boundary.
+Use case: customer usage billing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: account.usage.timeseries, account.usage, account.keys.create, account.keys.rotate, account.keys.revoke
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_legal_usage_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
